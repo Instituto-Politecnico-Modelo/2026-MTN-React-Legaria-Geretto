@@ -1,0 +1,21 @@
+{
+  "name": "2026-mtn-react-alonso-garayzar",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Instituto-Politecnico-Modelo/2026-MTN-React-Alonso-Garayzar#readme",
+  "bugs": {
+    "url": "https://github.com/Instituto-Politecnico-Modelo/2026-MTN-React-Alonso-Garayzar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Instituto-Politecnico-Modelo/2026-MTN-React-Alonso-Garayzar.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
